@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#060814"/><stop offset=".55" stop-color="#0B0A1F"/><stop offset="1" stop-color="#140B2B"/>
+</linearGradient>
+<linearGradient id="aur" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="700" y2="0" spreadMethod="reflect">
+  <stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+  <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1400 0" dur="10s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22D3EE" stop-opacity=".9"/><stop offset=".5" stop-color="#A78BFA" stop-opacity=".35"/><stop offset="1" stop-color="#F472B6" stop-opacity=".9"/>
+</linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/></pattern>
+
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="m"><rect width="1200" height="24" fill="url(#fade)"/></mask></defs>
+<rect y="11" width="1200" height="2" fill="url(#aur)" mask="url(#m)"/>
+<circle cx="600" cy="12" r="4" fill="#A78BFA" filter="url(#glow)"/>
+</svg>

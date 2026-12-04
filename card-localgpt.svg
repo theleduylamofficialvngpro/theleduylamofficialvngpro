@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="220" viewBox="0 0 590 220">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity=".85"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".06"/><stop offset="1" stop-color="#22D3EE" stop-opacity=".7"/></linearGradient>
+<filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+<clipPath id="c"><rect width="590" height="220" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="590" height="220" fill="#0B0F1E"/>
+  <circle cx="560" cy="10" r="120" fill="url(#g)" opacity=".38" filter="url(#bl)"><animate attributeName="opacity" values=".25;.5;.25" dur="6s" repeatCount="indefinite"/></circle>
+  <rect x="32" y="28" width="52" height="52" rx="15" fill="url(#g)"/>
+  <text x="58" y="61" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="20" font-weight="800" fill="#0B0F1E">AI</text>
+  <text x="100" y="52" font-family="'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#F8FAFC">LocalGPT Android AI Agent</text>
+  <text x="100" y="74" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="13" fill="#A78BFA">github.com/theleduylamofficialvngpro</text>
+  <text x="548" y="58" text-anchor="end" font-family="'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="22" fill="#64748B">↗</text>
+  <text x="32" y="120" font-family="'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="15.5" fill="#A5B4C8">An AI agent that runs language models</text><text x="32" y="142" font-family="'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="15.5" fill="#A5B4C8">locally — private, offline, on your device.</text>
+  <g transform="translate(32,170)"><rect width="83" height="26" rx="13" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".45"/><text x="41" y="17.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="600" fill="#E2E8F0">Android</text></g><g transform="translate(123,170)"><rect width="49" height="26" rx="13" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".45"/><text x="25" y="17.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="600" fill="#E2E8F0">LLM</text></g><g transform="translate(180,170)"><rect width="91" height="26" rx="13" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".45"/><text x="46" y="17.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="600" fill="#E2E8F0">AI Agent</text></g>
+</g>
+<rect x="1" y="1" width="588" height="218" rx="21" fill="none" stroke="url(#b)" stroke-width="1.5"/>
+</svg>

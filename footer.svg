@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#060814"/><stop offset=".55" stop-color="#0B0A1F"/><stop offset="1" stop-color="#140B2B"/>
+</linearGradient>
+<linearGradient id="aur" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="700" y2="0" spreadMethod="reflect">
+  <stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+  <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1400 0" dur="10s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22D3EE" stop-opacity=".9"/><stop offset=".5" stop-color="#A78BFA" stop-opacity=".35"/><stop offset="1" stop-color="#F472B6" stop-opacity=".9"/>
+</linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/></pattern>
+<clipPath id="clip"><rect width="1200" height="240" rx="28"/></clipPath></defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="240" fill="url(#bg)"/>
+  <circle cx="200" cy="260" r="170" fill="#22D3EE" opacity="0.45" filter="url(#blur)">
+  <animateTransform attributeName="transform" type="translate" values="0 0;100 -30;0 0" dur="14s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+  <circle cx="1000" cy="260" r="170" fill="#F472B6" opacity="0.45" filter="url(#blur)">
+  <animateTransform attributeName="transform" type="translate" values="0 0;-100 -30;0 0" dur="15s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+  <circle cx="600" cy="300" r="160" fill="#A78BFA" opacity="0.5" filter="url(#blur)">
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -50;0 0" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/></circle>
+  <rect width="1200" height="240" fill="url(#grid)"/>
+  <circle cx="497" cy="161" r="1" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.8s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="144" cy="165" r="0.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="5.7s" begin="1.9s" repeatCount="indefinite"/></circle>
+<circle cx="1138" cy="69" r="1" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="6.0s" begin="1.9s" repeatCount="indefinite"/></circle>
+<circle cx="1135" cy="131" r="1.6" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.7s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="320" cy="143" r="1.6" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="5.1s" begin="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="141" cy="50" r="0.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.6s" begin="0.1s" repeatCount="indefinite"/></circle>
+<circle cx="561" cy="131" r="1.6" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="5.0s" begin="3.7s" repeatCount="indefinite"/></circle>
+<circle cx="818" cy="196" r="1.6" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="5.9s" begin="0.5s" repeatCount="indefinite"/></circle>
+<circle cx="758" cy="34" r="0.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.0s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle cx="903" cy="209" r="1.2" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.0s" begin="3.3s" repeatCount="indefinite"/></circle>
+<circle cx="1185" cy="99" r="1.6" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.5s" begin="3.6s" repeatCount="indefinite"/></circle>
+<circle cx="68" cy="229" r="1.2" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="6.0s" begin="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="344" cy="188" r="1.2" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="5.9s" begin="3.6s" repeatCount="indefinite"/></circle>
+<circle cx="1175" cy="36" r="1" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.7s" begin="4.0s" repeatCount="indefinite"/></circle>
+<circle cx="556" cy="82" r="0.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="2.7s" begin="3.4s" repeatCount="indefinite"/></circle>
+<circle cx="1000" cy="32" r="1.2" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="5.3s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="318" cy="15" r="1.2" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.0s" begin="1.7s" repeatCount="indefinite"/></circle>
+<circle cx="253" cy="21" r="0.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.8s" begin="2.3s" repeatCount="indefinite"/></circle>
+<circle cx="1138" cy="81" r="1" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="6.0s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="167" cy="37" r="0.8" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="5.8s" begin="3.9s" repeatCount="indefinite"/></circle>
+<circle cx="607" cy="166" r="1.2" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="3.0s" begin="0.2s" repeatCount="indefinite"/></circle>
+<circle cx="705" cy="90" r="1.2" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="5.9s" begin="3.6s" repeatCount="indefinite"/></circle>
+<circle cx="783" cy="106" r="1.6" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="5.5s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle cx="1155" cy="36" r="1.2" fill="#fff"><animate attributeName="opacity" values=".1;.9;.1" dur="4.0s" begin="2.9s" repeatCount="indefinite"/></circle>
+  <path fill="#FFFFFF" fill-opacity=".05" d="M0 170 C 200 130 400 210 600 170 S 1000 130 1200 170 V240 H0Z">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 170 C 200 130 400 210 600 170 S 1000 130 1200 170 V240 H0Z;M0 175 C 200 210 400 130 600 175 S 1000 210 1200 165 V240 H0Z;M0 170 C 200 130 400 210 600 170 S 1000 130 1200 170 V240 H0Z"/></path>
+  <text x="600" y="104" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="40" font-weight="800" fill="url(#aur)" filter="url(#glow)">Thanks for stopping by!</text>
+  <text x="600" y="142" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace" font-size="16" fill="#94A3B8">code · create · innovate  —  see you in the next commit ✦</text>
+</g>
+<rect x="1" y="1" width="1198" height="238" rx="27" fill="none" stroke="url(#edge)" stroke-width="2"/>
+</svg>
